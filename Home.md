@@ -1,6 +1,6 @@
-**### Welcome to the GerenciadorSquad wiki!**
-Projeto Gerenciador de Squads feito no modelo MVC
-.NET CORE C#
-Frontend: HTML, CSS, JavaScript
-Backend: C#
+**### Welcome to the GerenciadorSquad wiki!**<br>
+Projeto Gerenciador de Squads feito no modelo MVC<br>
+.NET CORE C#<br>
+Frontend: HTML, CSS, JavaScript<br>
+Backend: C#<br>
 Banco de Dados: MySQL
